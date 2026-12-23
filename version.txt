@@ -1,3 +1,3 @@
-64
-https://raw.githubusercontent.com/ranashahza/melcon-tool/main/MELCON_Tool_v64.exe
-be18d87c0d27a7a826bd582bfac92769
+65
+https://raw.githubusercontent.com/ranashahza/melcon-tool/main/MELCON_Tool_v65.exe
+b3c33593db3b05c8521b2588bdbe159d
