@@ -1,3 +1,9 @@
-66
-https://raw.githubusercontent.com/ranashahza/melcon-tool/main/MELCON_Tool_v66.exe
-3aa5ec5e57277b6a903456cfda8c7eda
+67
+https://raw.githubusercontent.com/ranashahza/melcon-tool/main/MELCON_Tool_v67.exe
+b35779bb6a35df2c3cd7651993a4874e
+- MELCON v67
+- New hardware PC ID (motherboard + disk + network)
+- Reinstalling Windows will not change your PC ID or key
+- Changing one part (disk, network or motherboard) keeps the same key working
+- Your old key will keep working
+- Internet connection required
