@@ -1,8 +1,8 @@
-74
-https://raw.githubusercontent.com/ranashahza/melcon-tool/main/MELCON_Tool_v74.exe
-16e4649af64157bc148607e306396647
-- MELCON v74
+75
+https://raw.githubusercontent.com/ranashahza/melcon-tool/main/MELCON_Tool_v75.exe
+d44b8bface2a09bdaf8a3c7df587cfa9
+- MELCON v75
+- P0012 added for 768 KB files, monitor OFF updated
 - 1280 KB files: codes added, monitor OFF updated
 - Cultus / WagonR KA P0015 P0031 added
-- ES1228 / ES1239 / ES1255 P0130 P0030 VVT codes added
 - Internet connection required
